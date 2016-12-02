@@ -31,3 +31,5 @@ Press the reset button on the Arduino Uno, then upload using avrdude:
     avrdude -F -p m328p -c stk500v1 -P /dev/ttyACM0 -U flash:w:test.hex
 
 You may need to change some options, such as replacing "/dev/ttyACM0" with the desired serial port.
+
+For ease of use, I've written shell scripts for assembling and for uploading so there's less to type in.
