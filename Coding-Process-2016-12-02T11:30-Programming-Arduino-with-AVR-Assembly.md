@@ -20,7 +20,7 @@ Run the following to install avra and avrdude
     sudo apt-get install avra
     sudo apt-get install avrdude
 
-Create an .asm file for your code (example: [[test.asm|avr/test.asm]])
+Create an .asm file for your code (example: [test.asm](https://github.com/OrCarin/CET-3510-1KB-Contest/blob/master/avr/test.asm))
 
 Compile the code into a .hex file with avra:
 
