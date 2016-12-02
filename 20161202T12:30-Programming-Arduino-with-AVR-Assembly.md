@@ -32,4 +32,9 @@ Press the reset button on the Arduino Uno, then upload using avrdude:
 
 You may need to change some options, such as replacing "/dev/ttyACM0" with the desired serial port.
 
-For ease of use, I've written shell scripts for assembling and for uploading so there's less to type in.
+For ease of use, I've written shell scripts for assembling and for uploading so there's less to type in.  You can use ./compile or ./upload instead of those long commands.
+
+After a meeting with Alderick, I've found that there may be permission errors with avrdude on Linux.  Run the following commands to fix (replace username with your username):
+
+    sudo usermod -a -G dialout [username]
+    sudo chmod a+rw /dev/ttyACM*
